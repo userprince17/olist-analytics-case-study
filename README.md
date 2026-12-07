@@ -218,6 +218,10 @@ These are proposed actions based on descriptive analysis, not measured business 
 ## AI-assisted workflow and project ownership
 
 This is an independent learning and portfolio project. AI was used for mentoring, SQL explanations, troubleshooting, reconstructing missing SQL scripts, report design guidance, validation and documentation. I performed the local data preparation, query execution, analytical review and Power BI dashboard development with assistance. The recovered final SQL scripts were tested against my supplied SQLite database. No synthetic data or invented business outcomes were used.
+Author
+Prince Kumar V  3rd year BBA — Faculty of Management, SRMIST, KATTANKULATHUR, CHENNAI,TAMIL NADU 
+LinkedIN -- https://www.linkedin.com/in/prince-kumar-203360323/
+GITHUB -- https://github.com/userprince17
 
 ## Attribution
 
