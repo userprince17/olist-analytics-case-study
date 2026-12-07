@@ -13,6 +13,8 @@ Acquiring a seller is only the beginning of marketplace growth. This case study 
 
 The analysis connects Olist's public marketing funnel and Brazilian e-commerce datasets to evaluate acquisition performance, sales-cycle efficiency and observed post-deal order activity. It is designed to support marketing, sales and revenue operations decisions while keeping the underlying analysis reproducible.
 
+https://sore-dragon-a42.notion.site/From-Seller-Lead-to-First-Order-Olist-Analytics-Case-Study-42e6843b2f988118857af33420eb34d4?pvs=143
+
 ## Executive summary
 
 | Business metric | Result |
