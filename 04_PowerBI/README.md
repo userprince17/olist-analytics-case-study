@@ -79,6 +79,19 @@ with qualifying observed post-deal orders.
 
 ## File Availability
 
+The Power BI report files (.pbix) are available
+in this directory.
+
+Download and open them using Power BI Desktop
+to explore the dashboards, data models,
+DAX measures and interactive visualizations.
+
+Dashboard previews are available in the
+[Screenshots folder](../05_Screenshots/).
+
+Original dataset credit belongs to Olist.
+
+
 The original PBIX files are retained locally.
 This repository provides the analytical methodology,
 SQL scripts and KPI definitions for reference.
